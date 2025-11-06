@@ -1,0 +1,14 @@
+C:\Users\NelsonAntonio\Desktop\SistemaFuncionariosPOO\bin\Debug\net9.0\SistemaFuncionariosPOO.exe
+C:\Users\NelsonAntonio\Desktop\SistemaFuncionariosPOO\bin\Debug\net9.0\SistemaFuncionariosPOO.deps.json
+C:\Users\NelsonAntonio\Desktop\SistemaFuncionariosPOO\bin\Debug\net9.0\SistemaFuncionariosPOO.runtimeconfig.json
+C:\Users\NelsonAntonio\Desktop\SistemaFuncionariosPOO\bin\Debug\net9.0\SistemaFuncionariosPOO.dll
+C:\Users\NelsonAntonio\Desktop\SistemaFuncionariosPOO\bin\Debug\net9.0\SistemaFuncionariosPOO.pdb
+C:\Users\NelsonAntonio\Desktop\SistemaFuncionariosPOO\obj\Debug\net9.0\SistemaFuncionariosPOO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NelsonAntonio\Desktop\SistemaFuncionariosPOO\obj\Debug\net9.0\SistemaFuncionariosPOO.AssemblyInfoInputs.cache
+C:\Users\NelsonAntonio\Desktop\SistemaFuncionariosPOO\obj\Debug\net9.0\SistemaFuncionariosPOO.AssemblyInfo.cs
+C:\Users\NelsonAntonio\Desktop\SistemaFuncionariosPOO\obj\Debug\net9.0\SistemaFuncionariosPOO.csproj.CoreCompileInputs.cache
+C:\Users\NelsonAntonio\Desktop\SistemaFuncionariosPOO\obj\Debug\net9.0\SistemaFuncionariosPOO.dll
+C:\Users\NelsonAntonio\Desktop\SistemaFuncionariosPOO\obj\Debug\net9.0\refint\SistemaFuncionariosPOO.dll
+C:\Users\NelsonAntonio\Desktop\SistemaFuncionariosPOO\obj\Debug\net9.0\SistemaFuncionariosPOO.pdb
+C:\Users\NelsonAntonio\Desktop\SistemaFuncionariosPOO\obj\Debug\net9.0\SistemaFuncionariosPOO.genruntimeconfig.cache
+C:\Users\NelsonAntonio\Desktop\SistemaFuncionariosPOO\obj\Debug\net9.0\ref\SistemaFuncionariosPOO.dll

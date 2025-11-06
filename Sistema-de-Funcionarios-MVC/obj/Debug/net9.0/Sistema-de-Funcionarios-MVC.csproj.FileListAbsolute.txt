@@ -1,0 +1,8 @@
+C:\Users\NelsonAntonio\Desktop\Sistema-de-Funcionarios-MVC\Sistema-de-Funcionarios-MVC\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\NelsonAntonio\Desktop\Sistema-de-Funcionarios-MVC\Sistema-de-Funcionarios-MVC\obj\Debug\net9.0\Sistema-de-Funcionarios-MVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NelsonAntonio\Desktop\Sistema-de-Funcionarios-MVC\Sistema-de-Funcionarios-MVC\obj\Debug\net9.0\Sistema-de-Funcionarios-MVC.AssemblyInfoInputs.cache
+C:\Users\NelsonAntonio\Desktop\Sistema-de-Funcionarios-MVC\Sistema-de-Funcionarios-MVC\obj\Debug\net9.0\Sistema-de-Funcionarios-MVC.AssemblyInfo.cs
+C:\Users\NelsonAntonio\Desktop\Sistema-de-Funcionarios-MVC\Sistema-de-Funcionarios-MVC\obj\Debug\net9.0\Sistema-de-Funcionarios-MVC.csproj.CoreCompileInputs.cache
+C:\Users\NelsonAntonio\Desktop\Sistema-de-Funcionarios-MVC\Sistema-de-Funcionarios-MVC\obj\Debug\net9.0\Sistema-de-Funcionarios-MVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\NelsonAntonio\Desktop\Sistema-de-Funcionarios-MVC\Sistema-de-Funcionarios-MVC\obj\Debug\net9.0\Sistema-de-Funcionarios-MVC.RazorAssemblyInfo.cache
+C:\Users\NelsonAntonio\Desktop\Sistema-de-Funcionarios-MVC\Sistema-de-Funcionarios-MVC\obj\Debug\net9.0\Sistema-de-Funcionarios-MVC.RazorAssemblyInfo.cs
